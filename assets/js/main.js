@@ -206,7 +206,7 @@
           arrows: !!o("arrows"),
           speed: o("speed") ? o("speed") : 1e3,
           asNavFor: !!o("asnavfor") && o("asnavfor"),
-          autoplay: (o("autoplay"), !1),
+          autoplay: true,
           infinite: 0 != o("infinite"),
           slidesToShow: o("slide-show") ? o("slide-show") : 1,
           adaptiveHeight: !!o("adaptive-height"),
